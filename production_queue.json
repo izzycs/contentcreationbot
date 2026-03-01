@@ -1,0 +1,62 @@
+[
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Jay-Z vs Nas (Takeover vs Ether, the Summer of 2001)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Jay-Z vs Nas (Takeover vs Ether, the Summer of 2001).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Jay-Z vs Nas (Takeover vs Ether, the Summer of 2001)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:45:43",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Meek Mill vs Drake (Back to Back summer)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Meek Mill vs Drake (Back to Back summer).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Meek Mill vs Drake (Back to Back summer)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:45:43",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "The full Drake vs Kendrick 2024 timeline (day by day)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about The full Drake vs Kendrick 2024 timeline (day by day).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: The full Drake vs Kendrick 2024 timeline (day by day)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:45:43",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Not Like Us \u2014 Kendrick's victory lap",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Not Like Us \u2014 Kendrick's victory lap.\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Not Like Us \u2014 Kendrick's victory lap\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:45:43",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Remy Ma vs Nicki Minaj (ShETHER)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Remy Ma vs Nicki Minaj (ShETHER).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Remy Ma vs Nicki Minaj (ShETHER)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:45:43",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "batch_generation",
+    "theme": "moments in hip-hop history that changed the game but most Gen Z fans don't know about",
+    "filled_prompt": "# Prompt Set 5 \u2014 Batch Generation (Most Powerful)\n\nYou are the script engine for a high-volume R&B/hip-hop short-form content channel.\n\nGenerate 10 complete video scripts using the following brief.\n\nFor each script:\n- Title: (for internal tracking only)\n- Hook: (first 2 seconds, stops the scroll)\n- Body: (4-5 sentences, punchy, conversational)\n- CTA: (drives comments or follows)\n\nAll scripts should be 45-60 seconds when read aloud at a natural pace.\n\nVary the format: mix facts, stories, and debate angles. Do not repeat artists. Cover a range of eras (80s, 90s, 2000s, 2010s, now).\n\nTheme for this batch: moments in hip-hop history that changed the game but most Gen Z fans don't know about\n",
+    "template": "template_a_fast_facts",
+    "batch_mode": true,
+    "count": 10,
+    "queued_at": "2026-03-01T15:45:46",
+    "status": "pending"
+  }
+]
