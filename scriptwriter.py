@@ -44,12 +44,23 @@ def pick_topic(clusters: dict[str, str]) -> tuple[str, str]:
     return cluster_name, topic
 
 
+def pick_template(cluster_name: str) -> str:
+    """Pick the best CapCut template for this cluster."""
+    templates = config.CLUSTER_TEMPLATES.get(cluster_name, ["template_a_fast_facts"])
+    return templates[0]  # primary template; can randomize later
+
+
 def build_prompt(topic: str, cluster_name: str, fmt: str) -> str:
     """Build the script generation prompt."""
     format_cfg = config.FORMATS[fmt]
     cluster_display = cluster_name.replace("_", " ").title()
+    template = pick_template(cluster_name)
+    template_display = template.replace("_", " ").replace("template ", "Template ").title()
 
     return f"""{config.VOICE}
+
+CAPCUT TEMPLATE: {template_display}
+(See templates/{template}.md for visual specs)
 
 TASK: Write a {format_cfg['name']} script about: "{topic}"
 
@@ -116,6 +127,7 @@ def generate_batch_prompts(count: int = 5, fmt: str = "short") -> list[dict]:
                 "cluster": cluster_name,
                 "topic": topic,
                 "format": fmt,
+                "template": pick_template(cluster_name),
                 "prompt": build_prompt(topic, cluster_name, fmt),
             })
 

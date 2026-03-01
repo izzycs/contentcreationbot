@@ -53,7 +53,18 @@ You are a hip-hop culture commentator. Your tone is:
 - Never say "In this video" or "Hey guys" — just start with the hook
 """
 
+# Template mapping — which clusters favor which CapCut template
+CLUSTER_TEMPLATES = {
+    "beef_drama": ["template_c_debate_opinion", "template_a_fast_facts"],
+    "music_history": ["template_b_story_timeline", "template_a_fast_facts"],
+    "artist_deep_dives": ["template_b_story_timeline"],
+    "industry_tea": ["template_a_fast_facts", "template_c_debate_opinion"],
+    "cultural_moments": ["template_a_fast_facts", "template_b_story_timeline"],
+}
+
 # Output directories
 SCRIPTS_DIR = "scripts"
 OUTPUT_DIR = "output"
 CLUSTERS_DIR = "clusters"
+TEMPLATES_DIR = "templates"
+CONTENT_LIBRARY = "content-library"
