@@ -2,7 +2,7 @@
 
 - **Cluster:** beef_drama
 - **Template:** template_c_debate_opinion
-- **Prompt set:** beef_breakdowns
+- **Prompt set:** wild_facts
 - **Date:** 2026-03-01
 - **Status:** ✅ Ready for production
 
@@ -10,18 +10,16 @@
 
 ## Prompt
 
-# Prompt Set 1 — Beef Breakdowns
+# Prompt Set 3 — Wild Facts
 
-You are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Kanye vs Drake (Donda vs CLB rollout war).
+You are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Kanye vs Drake (Donda vs CLB rollout war) that most fans don't know.
 
-Structure:
-- Hook (first 2 seconds): One shocking or curious statement that stops the scroll
-- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff
-- CTA (5 seconds): Ask a debate question to drive comments
-
-Tone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use "actually", "here's the thing", "nobody talks about this".
-
-Format: Number each section. Keep sentences under 15 words each.
+Rules:
+- Each fact must be genuinely surprising, not surface-level Wikipedia info
+- Hook must be the most shocking fact of the five, stated as a question or bold claim
+- Conversational, fast-paced, no filler words
+- End with "follow for more [artist] deep dives"
+- Write exactly as it will be spoken on camera — no headers, no labels, just the script text
 
 Topic: Kanye vs Drake (Donda vs CLB rollout war)
 

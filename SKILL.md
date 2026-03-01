@@ -64,6 +64,25 @@ Brief-adapted scripts follow the same quality rules but naturally incorporate th
 - Approved scripts: `content-library/scripts/approved/`
 - Produced scripts: `content-library/scripts/produced/`
 
+## Scale Mode (Month 2+)
+
+Target: **200 finished scripts** before touching the posting calendar.
+
+During scale mode:
+- Produce 15-20 scripts per daily run (not 10)
+- Run `python3 library_tracker.py status` and include the progress bar in every report
+- Run `python3 library_tracker.py audit` weekly — fix cluster imbalances
+- When library hits 200: run `python3 library_tracker.py schedule-plan --months 6`
+- That generates a 6-month posting calendar at 1 video/day rotating across channels
+- After scheduling: the human walks away. Library runs itself.
+
+Milestones to announce:
+- 🎯 25 scripts: "Quarter of the way there"
+- 🎯 50 scripts: "Library growing — ready for Content Rewards briefs"
+- 🎯 100 scripts: "Halfway! At current velocity, X days to 200"
+- 🎯 150 scripts: "Sprint to the finish — 50 more"
+- 🎯 200 scripts: "🎉 LIBRARY COMPLETE. Ready to schedule and walk away."
+
 ## Voice Reference
 
 Conversational, like telling a friend a crazy story. Knowledgeable but never pretentious — fan first. Use slang naturally. Build tension with "wait, it gets crazier" moments. Reference specific details for credibility.

@@ -79,7 +79,9 @@
     "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Remy Ma vs Nicki Minaj (ShETHER).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Remy Ma vs Nicki Minaj (ShETHER)\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_remy-ma-vs-nicki-minaj-shether.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "beef_breakdowns",
@@ -125,7 +127,9 @@
     "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: Get Rich or Die Tryin' (2003) \u2014 50 Cent's cultural takeover\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_get-rich-or-die-tryin-2003-50-cents-cultural-takeo.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "album_anniversary",
@@ -135,7 +139,9 @@
     "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: \"Empire State of Mind\" was offered to other artists first\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_empire-state-of-mind-was-offered-to-other-artists.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "wild_facts",
@@ -145,7 +151,9 @@
     "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Kanye vs Drake (Donda vs CLB rollout war) that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Kanye vs Drake (Donda vs CLB rollout war)\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_kanye-vs-drake-donda-vs-clb-rollout-war.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "wild_facts",
@@ -165,7 +173,9 @@
     "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Pharrell producing for Clipse before N.E.R.D. that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Pharrell producing for Clipse before N.E.R.D.\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_pharrell-producing-for-clipse-before-nerd.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "industry_story",
@@ -175,7 +185,9 @@
     "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: Chance the Rapper proved you don't need a label\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_chance-the-rapper-proved-you-dont-need-a-label.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "industry_story",
@@ -185,7 +197,9 @@
     "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: How Prince fought to own his name\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_how-prince-fought-to-own-his-name.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "industry_story",
@@ -195,7 +209,9 @@
     "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: Kesha vs Dr. Luke \u2014 the legal battle that changed the industry\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:47:29",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_kesha-vs-dr-luke-the-legal-battle-that-changed-the.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "brief_tunedin_(example)",
@@ -207,7 +223,9 @@
     "brief_brand": "TunedIn (example)",
     "brief_file": "briefs/example_brief.md",
     "queued_at": "2026-03-01T15:49:58",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_freddie-gibbs-madlib-piata.md",
+    "completed_at": "2026-03-01T15:52:16"
   },
   {
     "prompt_set": "brief_tunedin_(example)",
@@ -231,6 +249,94 @@
     "brief_brand": "TunedIn (example)",
     "brief_file": "briefs/example_brief.md",
     "queued_at": "2026-03-01T15:49:58",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_tyler-the-creators-camp-flog-gnaw-festivals.md",
+    "completed_at": "2026-03-01T15:52:16"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Ice Cube vs NWA (No Vaseline, the greatest diss track debate)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Ice Cube vs NWA (No Vaseline, the greatest diss track debate).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Ice Cube vs NWA (No Vaseline, the greatest diss track debate)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_ice-cube-vs-nwa-no-vaseline-the-greatest-diss-trac.md",
+    "completed_at": "2026-03-01T15:52:16"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Prince vs Warner Bros (the symbol era)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Prince vs Warner Bros (the symbol era).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Prince vs Warner Bros (the symbol era)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_prince-vs-warner-bros-the-symbol-era.md",
+    "completed_at": "2026-03-01T15:52:16"
+  },
+  {
+    "prompt_set": "album_anniversary",
+    "cluster": "music_history",
+    "topic": "How Metro Boomin builds beats",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: How Metro Boomin builds beats\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_how-metro-boomin-builds-beats.md",
+    "completed_at": "2026-03-01T15:52:16"
+  },
+  {
+    "prompt_set": "album_anniversary",
+    "cluster": "music_history",
+    "topic": "Channel Orange (2012) \u2014 Frank Ocean's breakthrough",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: Channel Orange (2012) \u2014 Frank Ocean's breakthrough\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "wild_facts",
+    "cluster": "music_history",
+    "topic": "Pharrell and the Neptunes' Virginia Beach sessions",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Pharrell and the Neptunes' Virginia Beach sessions that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Pharrell and the Neptunes' Virginia Beach sessions\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "wild_facts",
+    "cluster": "artist_deep_dives",
+    "topic": "Megan Thee Stallion's Hot Girl Summer breakthrough",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Megan Thee Stallion's Hot Girl Summer breakthrough that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Megan Thee Stallion's Hot Girl Summer breakthrough\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "industry_story",
+    "cluster": "industry_tea",
+    "topic": "How 360 deals work (and why they're predatory)",
+    "template": "template_a_fast_facts",
+    "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: How 360 deals work (and why they're predatory)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "industry_story",
+    "cluster": "industry_tea",
+    "topic": "Andre 3000's \"International Players Anthem\" verse \u2014 recorded in one take",
+    "template": "template_a_fast_facts",
+    "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: Andre 3000's \"International Players Anthem\" verse \u2014 recorded in one take\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:52:16",
     "status": "pending"
   }
 ]

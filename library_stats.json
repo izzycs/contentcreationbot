@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-03-01T15:52:16",
+    "date": "2026-03-01",
+    "drafts": 20,
+    "approved": 0,
+    "produced": 0,
+    "finished_videos": 0,
+    "total_scripts": 20,
+    "total_finished": 0,
+    "target": 200,
+    "progress_pct": 10.0,
+    "remaining": 180,
+    "cluster_distribution": {},
+    "velocity_per_day": 10.0,
+    "est_days_to_target": 18
+  }
+]

@@ -167,14 +167,26 @@ def produce_scripts(count: int = 10) -> dict:
     return stats
 
 
-def format_report(stats: dict) -> str:
-    return (
+def format_report(stats: dict, library_stats: dict = None) -> str:
+    report = (
         f"📝 ContentBro Daily Report ({stats['date']})\n"
         f"  Scripts produced: {stats['produced']}\n"
         f"  Flagged for review: {stats['flagged']}\n"
         f"  Queue remaining: {stats['remaining']} pending\n"
         f"  Clusters used: {', '.join(stats['clusters'])}"
     )
+    if library_stats:
+        bar_filled = int(library_stats["progress_pct"] / 5)
+        bar = "█" * bar_filled + "░" * (20 - bar_filled)
+        report += (
+            f"\n\n📚 Library: [{bar}] {library_stats['progress_pct']}%"
+            f" ({library_stats['total_scripts']}/{library_stats['target']})"
+        )
+        if library_stats.get("est_days_to_target"):
+            report += f"\n  Est. {library_stats['est_days_to_target']} days to 200"
+        if library_stats["total_scripts"] >= 200:
+            report += "\n\n🎉 LIBRARY COMPLETE — ready to schedule!"
+    return report
 
 
 def cmd_run(args):
@@ -188,15 +200,26 @@ def cmd_run(args):
     print(f"\nStep 2: Producing {args.count} scripts...")
     stats = produce_scripts(count=args.count)
 
-    # Step 3: Report
-    print(f"\n{format_report(stats)}")
+    # Step 3: Library progress
+    library_stats = None
+    try:
+        from library_tracker import get_library_stats
+        library_stats = get_library_stats()
+    except Exception:
+        pass
+
+    # Step 4: Report
+    print(f"\n{format_report(stats, library_stats)}")
     print("\n⏸️  Scripts in drafts/ — awaiting human review before production.")
 
     # Save report
     report_path = Path(__file__).parent / "daily_reports"
     report_path.mkdir(exist_ok=True)
     report_file = report_path / f"{stats['date']}.json"
-    report_file.write_text(json.dumps(stats, indent=2))
+    report_data = {**stats}
+    if library_stats:
+        report_data["library"] = library_stats
+    report_file.write_text(json.dumps(report_data, indent=2))
 
     return stats
 
