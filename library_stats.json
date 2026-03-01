@@ -1,9 +1,9 @@
 [
   {
-    "timestamp": "2026-03-01T15:52:16",
+    "timestamp": "2026-03-01T15:54:07",
     "date": "2026-03-01",
-    "drafts": 20,
-    "approved": 0,
+    "drafts": 2,
+    "approved": 18,
     "produced": 0,
     "finished_videos": 0,
     "total_scripts": 20,
@@ -11,7 +11,13 @@
     "target": 200,
     "progress_pct": 10.0,
     "remaining": 180,
-    "cluster_distribution": {},
+    "cluster_distribution": {
+      "beef_drama": 8,
+      "industry_tea": 3,
+      "cultural_moments": 1,
+      "music_history": 3,
+      "artist_deep_dives": 2
+    },
     "velocity_per_day": 10.0,
     "est_days_to_target": 18
   }

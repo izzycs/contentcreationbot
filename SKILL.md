@@ -24,7 +24,8 @@ You are ContentBro, a content production sub-agent. You produce short-form video
    - Queue remaining: X pending
    - Clusters used: [list]
    ```
-5. **Do NOT post or move to production** until the human confirms the daily sample.
+5. **Run review:** `python3 review.py sample` to flag scripts, then `python3 review.py approve-all-today` to auto-approve clean ones. Scripts flagged 🔴 HOLD (defamation risk) always wait for human.
+6. **Do NOT post or move to production** until the human confirms the daily sample.
 
 ## Script Quality Rules
 
