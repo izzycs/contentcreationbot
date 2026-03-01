@@ -44,6 +44,17 @@ Add `[REVIEW]` tag when a script contains:
 - "First ever" or "only artist to" type claims
 - Anything about an artist's personal life (relationships, health, family)
 
+## Brief Adaptation
+
+When the human says "New brief: [details]", do this:
+1. Save the brief to `briefs/YYYY-MM-DD_brand-name.md` using the brief template format
+2. Run `python3 brief_adapter.py load briefs/YYYY-MM-DD_brand-name.md`
+3. Run `python3 brief_adapter.py produce --brief brand-name --count 5`
+4. Then run the normal script generation workflow on those queued items
+5. Report: "Loaded [brand] brief. Generated X adapted scripts. Ready for review."
+
+Brief-adapted scripts follow the same quality rules but naturally incorporate the brief's requirements (brand mentions, hashtags, topic constraints). They should NOT feel like ads.
+
 ## File Paths
 
 - Clusters: `clusters/*.md`

@@ -1,0 +1,23 @@
+[
+  {
+    "file": "briefs/example_brief.md",
+    "raw": "# Brief: [EXAMPLE] \u2014 Streaming Platform Summer Campaign\n\n- **Brand:** TunedIn (example)\n- **Platform:** Content Rewards\n- **Category:** Music/Audio\n- **Deadline:** 2026-04-15\n- **Pay:** $150 per video (3 videos requested)\n- **Requirements:**\n  - Topic: Summer anthems, throwback hits, nostalgia-driven\n  - Duration: 45-60 seconds\n  - Must include: At least 3 song mentions, \"available on [platform]\" CTA\n  - Must avoid: Explicit content, artist beef/drama\n  - Hashtags required: #TunedIn #SummerVibes #ThrowbackHits\n- **Notes:** They want feel-good nostalgia, not controversy. Focus on 2000s-2010s era.\n\n## Cluster Mapping\n\nBest fit: `music_history`, `cultural_moments`\nSubtopics to pull from:\n- Classic album anniversaries (summer releases)\n- Songs that defined summers\n- Behind the scenes of iconic recordings\n- Music video era throwbacks\n\n## Adjusted Prompt\n\nSame format as Prompt Set 2 (Album Anniversary) but swap:\n- CTA \u2192 \"Stream these on [TunedIn] \u2014 link in bio\"\n- Tone \u2192 More upbeat/nostalgic, less edgy\n- Topics \u2192 Summer-specific selections only\n",
+    "brand": "TunedIn (example)",
+    "platform": "Content Rewards",
+    "category": "Music/Audio",
+    "deadline": "2026-04-15",
+    "pay": "$150 per video (3 videos requested)",
+    "duration": "45-60 seconds",
+    "hashtags": "#TunedIn #SummerVibes #ThrowbackHits",
+    "must_include": "At least 3 song mentions, \"available on [platform]\" CTA",
+    "must_avoid": "Explicit content, artist beef/drama",
+    "topic_constraints": "Summer anthems, throwback hits, nostalgia-driven",
+    "loaded_at": "2026-03-01T15:49:54",
+    "suggested_clusters": [
+      "music_history",
+      "beef_drama",
+      "cultural_moments",
+      "artist_deep_dives"
+    ]
+  }
+]
