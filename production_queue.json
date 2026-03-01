@@ -7,7 +7,9 @@
     "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Jay-Z vs Nas (Takeover vs Ether, the Summer of 2001).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Jay-Z vs Nas (Takeover vs Ether, the Summer of 2001)\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:45:43",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_jay-z-vs-nas-takeover-vs-ether-the-summer-of-2001.md",
+    "completed_at": "2026-03-01T15:47:29"
   },
   {
     "prompt_set": "beef_breakdowns",
@@ -17,7 +19,9 @@
     "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Meek Mill vs Drake (Back to Back summer).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Meek Mill vs Drake (Back to Back summer)\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:45:43",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_meek-mill-vs-drake-back-to-back-summer.md",
+    "completed_at": "2026-03-01T15:47:29"
   },
   {
     "prompt_set": "beef_breakdowns",
@@ -27,7 +31,9 @@
     "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about The full Drake vs Kendrick 2024 timeline (day by day).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: The full Drake vs Kendrick 2024 timeline (day by day)\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:45:43",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_the-full-drake-vs-kendrick-2024-timeline-day-by-da.md",
+    "completed_at": "2026-03-01T15:47:29"
   },
   {
     "prompt_set": "beef_breakdowns",
@@ -37,7 +43,9 @@
     "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Not Like Us \u2014 Kendrick's victory lap.\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Not Like Us \u2014 Kendrick's victory lap\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:45:43",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_not-like-us-kendricks-victory-lap.md",
+    "completed_at": "2026-03-01T15:47:29"
   },
   {
     "prompt_set": "beef_breakdowns",
@@ -47,7 +55,9 @@
     "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Remy Ma vs Nicki Minaj (ShETHER).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Remy Ma vs Nicki Minaj (ShETHER)\n",
     "batch_mode": false,
     "queued_at": "2026-03-01T15:45:43",
-    "status": "pending"
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_remy-ma-vs-nicki-minaj-shether.md",
+    "completed_at": "2026-03-01T15:47:29"
   },
   {
     "prompt_set": "batch_generation",
@@ -57,6 +67,134 @@
     "batch_mode": true,
     "count": 10,
     "queued_at": "2026-03-01T15:45:46",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_moments-in-hip-hop-history-that-changed-the-game-b.md",
+    "completed_at": "2026-03-01T15:47:29"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Remy Ma vs Nicki Minaj (ShETHER)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Remy Ma vs Nicki Minaj (ShETHER).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Remy Ma vs Nicki Minaj (ShETHER)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Kanye vs Drake (Donda vs CLB rollout war)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Kanye vs Drake (Donda vs CLB rollout war).\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Kanye vs Drake (Donda vs CLB rollout war)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_kanye-vs-drake-donda-vs-clb-rollout-war.md",
+    "completed_at": "2026-03-01T15:47:29"
+  },
+  {
+    "prompt_set": "beef_breakdowns",
+    "cluster": "beef_drama",
+    "topic": "Eminem vs Benzino / The Source magazine",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 1 \u2014 Beef Breakdowns\n\nYou are a short-form video scriptwriter specializing in R&B and hip-hop content. Write a 45-60 second vertical video script about Eminem vs Benzino / The Source magazine.\n\nStructure:\n- Hook (first 2 seconds): One shocking or curious statement that stops the scroll\n- Body (30-40 seconds): 4-5 punchy facts or story beats, one sentence each, conversational tone, no fluff\n- CTA (5 seconds): Ask a debate question to drive comments\n\nTone: Direct, energetic, like you're telling a friend something they don't know. No formal language. Use \"actually\", \"here's the thing\", \"nobody talks about this\".\n\nFormat: Number each section. Keep sentences under 15 words each.\n\nTopic: Eminem vs Benzino / The Source magazine\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_eminem-vs-benzino-the-source-magazine.md",
+    "completed_at": "2026-03-01T15:47:29"
+  },
+  {
+    "prompt_set": "album_anniversary",
+    "cluster": "music_history",
+    "topic": "\"Humble\" beat was originally for someone else",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: \"Humble\" beat was originally for someone else\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "done",
+    "script_path": "/data/.openclaw/workspace/contentbro/content-library/scripts/drafts/2026-03-01_humble-beat-was-originally-for-someone-else.md",
+    "completed_at": "2026-03-01T15:47:29"
+  },
+  {
+    "prompt_set": "album_anniversary",
+    "cluster": "music_history",
+    "topic": "Get Rich or Die Tryin' (2003) \u2014 50 Cent's cultural takeover",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: Get Rich or Die Tryin' (2003) \u2014 50 Cent's cultural takeover\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "album_anniversary",
+    "cluster": "music_history",
+    "topic": "\"Empire State of Mind\" was offered to other artists first",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 2 \u2014 Album Anniversary\n\nYou are a short-form video scriptwriter for an R&B/hip-hop channel. Write a 45-60 second script for a throwback video about a classic album.\n\nStructure:\n- Hook: Start with the year and one wild context fact (\"In [year], nobody was ready for what was about to drop...\")\n- Body: 3-4 things people forgot or never knew about the album (recording stories, samples used, features that almost didn't happen, chart context, cultural impact)\n- CTA: \"Drop your favorite track in the comments\"\n\nTone: Nostalgic but informative. Like a music nerd who actually lived through it. No lists. Write it as flowing speech, not bullet points.\n\nAlbum: \"Empire State of Mind\" was offered to other artists first\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "wild_facts",
+    "cluster": "beef_drama",
+    "topic": "Kanye vs Drake (Donda vs CLB rollout war)",
+    "template": "template_c_debate_opinion",
+    "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Kanye vs Drake (Donda vs CLB rollout war) that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Kanye vs Drake (Donda vs CLB rollout war)\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "wild_facts",
+    "cluster": "music_history",
+    "topic": "Get Rich or Die Tryin' (2003) \u2014 50 Cent's cultural takeover",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Get Rich or Die Tryin' (2003) \u2014 50 Cent's cultural takeover that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Get Rich or Die Tryin' (2003) \u2014 50 Cent's cultural takeover\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "wild_facts",
+    "cluster": "artist_deep_dives",
+    "topic": "Pharrell producing for Clipse before N.E.R.D.",
+    "template": "template_b_story_timeline",
+    "filled_prompt": "# Prompt Set 3 \u2014 Wild Facts\n\nYou are writing a script for a faceless R&B/hip-hop short-form video channel. Give me a 45-60 second script with 5 wild facts about Pharrell producing for Clipse before N.E.R.D. that most fans don't know.\n\nRules:\n- Each fact must be genuinely surprising, not surface-level Wikipedia info\n- Hook must be the most shocking fact of the five, stated as a question or bold claim\n- Conversational, fast-paced, no filler words\n- End with \"follow for more [artist] deep dives\"\n- Write exactly as it will be spoken on camera \u2014 no headers, no labels, just the script text\n\nTopic: Pharrell producing for Clipse before N.E.R.D.\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "industry_story",
+    "cluster": "industry_tea",
+    "topic": "Chance the Rapper proved you don't need a label",
+    "template": "template_a_fast_facts",
+    "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: Chance the Rapper proved you don't need a label\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "industry_story",
+    "cluster": "industry_tea",
+    "topic": "How Prince fought to own his name",
+    "template": "template_a_fast_facts",
+    "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: How Prince fought to own his name\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
+    "status": "pending"
+  },
+  {
+    "prompt_set": "industry_story",
+    "cluster": "industry_tea",
+    "topic": "Kesha vs Dr. Luke \u2014 the legal battle that changed the industry",
+    "template": "template_a_fast_facts",
+    "filled_prompt": "# Prompt Set 4 \u2014 Industry Story\n\nWrite a 60-second short-form video script about a real R&B/hip-hop industry story.\n\nHook options to choose the best one from:\nA) A question that creates FOMO (\"Did you know [artist] almost signed to the wrong label?\")\nB) A bold statement (\"This one meeting changed [artist]'s entire career\")\nC) A contrast (\"[Artist] went from [bad situation] to [success] in 12 months\")\n\nBody: Tell the story in 5-6 short punchy sentences. Include one specific detail that makes it feel real (a year, a location, a specific person involved).\n\nCTA: A question that makes people want to defend or debate their favorite artist.\n\nStory: Kesha vs Dr. Luke \u2014 the legal battle that changed the industry\n",
+    "batch_mode": false,
+    "queued_at": "2026-03-01T15:47:29",
     "status": "pending"
   }
 ]
